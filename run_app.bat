@@ -1,0 +1,9 @@
+@echo off
+echo Starting NorDex Manufacturing - Shift Performance Analytics Platform...
+echo.
+echo Installing/Updating dependencies...
+pip install -r requirements.txt
+echo.
+echo Launching Streamlit application...
+streamlit run app_comprehensive.py
+pause
